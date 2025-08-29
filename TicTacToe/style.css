@@ -1,0 +1,86 @@
+/* custom styling for the complete document */
+* {
+    padding : 0px;
+    margin : 0px;
+}
+
+body {
+    background-color: #548687;
+    text-align: center;
+}
+
+.container {
+    height : 70vh;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height : 60vmin;
+    width : 60vmin;
+    display : flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap : 1rem;
+}
+
+.btn {
+    height : 18vmin;
+    width : 18vmin;
+    border-radius: 1.1rem;
+    border : none;
+    box-shadow: 0 0 1rem rgb(0,0,0,0.8);
+    font-size : 8vmin;
+    background-color: bisque;
+}
+
+#resetbtn {
+    height : 2rem;
+    width : 5rem;
+    background-color: rgb(239, 115, 140);
+    color : black;
+    font-size: 1rem;
+    border-radius: 10px;
+    border : none;
+    box-shadow: 0 0 1rem rgb(235, 63, 215);
+}
+
+#newgame {
+    height : 2rem;
+    width : 6rem;
+    background-color: rgb(237, 245, 36);
+    color : black;
+    font-size: 1rem;
+    border-radius: 10px;
+    border : none;
+    box-shadow: 0 0 1rem rgb(235, 63, 215);
+}
+
+#hdng {
+    color :#ffffff
+}
+
+
+.hide {
+    display: none;
+}
+
+#msg {
+    font-size: 50px;
+    color : rgb(255, 255, 255);
+}
+
+.msgcontainer {
+    height : 100vmin;
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap : 4rem;
+    
+}
+.hide {
+    display: none;
+}
